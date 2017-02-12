@@ -11,4 +11,4 @@ This wiki is indexing the bots of general.io. If you have not played the general
 - Make Move
 
 ## Problem 
-Now, the ranking system is not very good. So I will try a new ranking method. The key is **finding the best path** for it. I will get more about path-finding to make bot TNT better and smarter.
+Now, the ranking system is not very good. So I will try a new ranking method. The key is **[finding the best path](https://github.com/tim-hub/generals.io-python-bot-TNT/wiki/Pathfinding)** for it. I will get more about path-finding to make bot TNT better and smarter.
