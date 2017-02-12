@@ -1,3 +1,4 @@
+# Bot TNT(Generals.IO Bot) Wiki 
 Welcome to the generals.io python bot - **Bot TNT Wiki**!
 
 This wiki is indexing the bots of general.io. If you have not played the general.io, I advised you to try!!!
